@@ -3,11 +3,18 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [RPEM-1 Test Code NTC Temperature](RPEM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
-| [RPEM-1 Test Code Status LED](RPEM-1_Test_Code_Status_LED/) | Arduino sketches. |
-| [RPEM-1 Test Code Wifi Scanner](RPEM-1_Test_Code_Wifi_Scanner/) | Arduino sketches. |
+| [RPEM-1 Test Code NTC Temperature](RPEM-1_Test_Code_NTC_Temperature/) | Read and calculate temperature from the NTC input. |
+| [RPEM-1 Test Code Status LED](RPEM-1_Test_Code_Status_LED/) | Exercise the named onboard indicator LED. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [RPEM-1 Test Code Wifi Scanner](RPEM-1_Test_Code_Wifi_Scanner/) | Scan for nearby Wi-Fi networks and report them to serial. |
 <!-- /ditronix-code-index -->
 
 **RPEM ESP8266 Remote Power Energy Monitor**
