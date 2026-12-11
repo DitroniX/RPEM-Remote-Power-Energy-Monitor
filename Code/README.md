@@ -1,3 +1,15 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [RPEM-1 Test Code NTC Temperature](RPEM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
+| [RPEM-1 Test Code Status LED](RPEM-1_Test_Code_Status_LED/) | Arduino sketches. |
+| [RPEM-1 Test Code Wifi Scanner](RPEM-1_Test_Code_Wifi_Scanner/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 **RPEM ESP8266 Remote Power Energy Monitor**
 
 ------------
