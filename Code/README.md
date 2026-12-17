@@ -68,3 +68,17 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+
+<!-- codex-code-tree -->
+## Code tree
+
+```text
+Code/
+├── RPEM-1_Test_Code_NTC_Temperature/
+├── RPEM-1_Test_Code_Status_LED/
+├── RPEM-1_Test_Code_Wifi_Scanner/
+```
+
+This tree lists the firmware and example areas in this repository.
+<!-- /codex-code-tree -->
+
