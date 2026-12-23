@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **RPEM Remote Power and Ene
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/rpem/) · [GitHub Wiki](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/rpem/) · [GitHub Wiki](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Inputs, outputs and I²C peripherals
