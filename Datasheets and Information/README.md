@@ -64,3 +64,15 @@ Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
 ---
 
 DitroniX · STEM technology for the community · RPEM Remote Power and Energy Monitor
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="RPEM%20SDK%20v1%202210-104%20%20SDK%20Angled.jpg" alt="RPEM SDK v1 2210-104  SDK Angled" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20%20SDK%20Angled.jpg)<br>[RPEM SDK v1 2210-104  SDK Angled.jpg](RPEM%20SDK%20v1%202210-104%20%20SDK%20Angled.jpg) | [<img src="RPEM%20SDK%20v1%202210-104%20%20SDK%20PTH%20Anged.jpg" alt="RPEM SDK v1 2210-104  SDK PTH Anged" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20%20SDK%20PTH%20Anged.jpg)<br>[RPEM SDK v1 2210-104  SDK PTH Anged.jpg](RPEM%20SDK%20v1%202210-104%20%20SDK%20PTH%20Anged.jpg) | [<img src="RPEM%20SDK%20v1%202210-104%20Enclosure.jpg" alt="RPEM SDK v1 2210-104 Enclosure" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20Enclosure.jpg)<br>[RPEM SDK v1 2210-104 Enclosure.jpg](RPEM%20SDK%20v1%202210-104%20Enclosure.jpg) |
+| [<img src="RPEM%20SDK%20v1%202210-104%20PCB%20Components.png" alt="RPEM SDK v1 2210-104 PCB Components" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20PCB%20Components.png)<br>[RPEM SDK v1 2210-104 PCB Components.png](RPEM%20SDK%20v1%202210-104%20PCB%20Components.png) | [<img src="RPEM%20SDK%20v1%202210-104%20SDK%20in%20Enclosure.jpg" alt="RPEM SDK v1 2210-104 SDK in Enclosure" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20SDK%20in%20Enclosure.jpg)<br>[RPEM SDK v1 2210-104 SDK in Enclosure.jpg](RPEM%20SDK%20v1%202210-104%20SDK%20in%20Enclosure.jpg) | [<img src="RPEM%20SDK%20v1%202210-104%20SDK%20PTH.jpg" alt="RPEM SDK v1 2210-104 SDK PTH" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20SDK%20PTH.jpg)<br>[RPEM SDK v1 2210-104 SDK PTH.jpg](RPEM%20SDK%20v1%202210-104%20SDK%20PTH.jpg) |
+| [<img src="RPEM%20SDK%20v1%202210-104%20SDK.jpg" alt="RPEM SDK v1 2210-104 SDK" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20SDK.jpg)<br>[RPEM SDK v1 2210-104 SDK.jpg](RPEM%20SDK%20v1%202210-104%20SDK.jpg) | [<img src="RPEM%20SDK%20v1%202210-104%20SMT%20Only.jpg" alt="RPEM SDK v1 2210-104 SMT Only" width="180" loading="lazy">](RPEM%20SDK%20v1%202210-104%20SMT%20Only.jpg)<br>[RPEM SDK v1 2210-104 SMT Only.jpg](RPEM%20SDK%20v1%202210-104%20SMT%20Only.jpg) | [<img src="RPEM%20v1%20Remote%20Power%20Energy%20Monitor%20SDK%20Connections.jpg" alt="RPEM v1 Remote Power Energy Monitor SDK Connections" width="180" loading="lazy">](RPEM%20v1%20Remote%20Power%20Energy%20Monitor%20SDK%20Connections.jpg)<br>[RPEM v1 Remote Power Energy Monitor SDK Connections.jpg](RPEM%20v1%20Remote%20Power%20Energy%20Monitor%20SDK%20Connections.jpg) |
+<!-- /ditronix-image-thumbnails -->
