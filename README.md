@@ -2,6 +2,12 @@
 
 RPEM is a STEM project, providing a flexible Remote Power Energy Monitor SDK for your Solar/Wind/Battery/Inverter System.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/rpem/) · [Code docs](https://docs.ditronix.net/code/RPEM-Remote-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/RPEM-Remote-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2022/05/RPEM-v1-Remote-Power-Energy-Monitor-SDK-Connections-scaled.jpg?raw=true)
